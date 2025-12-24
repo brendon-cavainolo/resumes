@@ -1,0 +1,509 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/rendercv/rendercv/refs/tags/v2.5/schema.json
+cv:
+  name: Brendon Cavainolo
+  headline: 
+  location: Pittsburgh, PA
+  email: brendon.cavainolo@outlook.com
+  photo:
+  phone:
+  website: https://brendoncavainolo.com
+  social_networks:
+    - network: LinkedIn
+      username: brendon-cavainolo
+    - network: GitHub
+      username: brendon-cavainolo
+  custom_connections:
+  sections:
+    Welcome to RenderCV:
+      - RenderCV reads a CV written in a YAML file, and generates a PDF with professional typography.
+      - See the [documentation](https://docs.rendercv.com) for more details.
+    education:
+      - institution: University of Central Florida
+        area: Aerospace Engineering
+        degree: PhD
+        date:
+        start_date: 2021-08
+        end_date: 2024-12
+        location: Orlando, FL
+        summary:
+        highlights:
+          - 'Dissertation: Numerical and Analytical Evaluations of Impact of Atmospheric Particles on Aircraft'
+          - 'Advisor: Prof. Michael P. Kinzel'
+          - NSF Graduate Research Fellowship (2021)
+      - institution: University of Central Florida
+        area: Aerospace Engineering
+        degree: BS
+        date:
+        start_date: 2017-08
+        end_date: 2021-05
+        location: Orlando, FL
+        summary:
+        highlights:
+      - institution: University of Central Florida
+        area: Aerospace Engineering
+        degree: BS
+        date:
+        start_date: 2021-08
+        end_date: 2023-05
+        location: Orlando, FL
+        summary:
+        highlights:
+    experience:
+      - company: Luminaflows (Advanced CFD Solutions, LLC.)
+        position: Chief Technology Officer
+        date:
+        start_date: 2025-07
+        end_date: present
+        location: Remote
+        summary:
+        highlights:
+          - Developed two winning proposals for government RFPs, securing contract awards through knowledge-based technical writing and compliance.
+          - Lead development effort of coupled discrete-event simulation and digital-twin for warehouse logistics.
+          - Deployed real-time lattice-boltzmann computational fluid dynamics solver for simulating rotorcraft around obstacles.
+          - Lead CMMC Level 2 self-assessment and implementation of cybersecurity best practices.
+      - company: Embry-Riddle Aeronautical University
+        position: Postdoctoral Research Scholar
+        date:
+        start_date: 2025-02
+        end_date: present
+        location: Daytona Beach, FL (remote)
+        summary:
+        project: DARPA Albatross
+        highlights:
+          - Provided computational modeling support for full vehicle development cycle.
+          - Created a tool to downsample weather forecasts to use as boundary conditions for mesoscale CFD models.
+          - Automated weather-to-CFD pipeline with GPU-based HPC, achieving real-time results
+      - company: University of Central Florida
+        position: Graduate Research Assistant
+        date:
+        start_date: 2021-08
+        end_date: 2024-12
+        location: Orlando, FL
+        summary:
+        highlights:
+        project: Hypersonic Shock-droplet Interactions (AFOSR)
+          - Developed computational models to understand the physics of high-speed shocks interacting with droplets
+          - Created in-solver algorithms to understand relative contributions of different forces on droplets
+          - Used image-processing techniques to extract droplet shape data to compare to experiments
+          - Employed signal processing algorithms to analyze droplet instabilities
+        project: Molten droplet infiltration in thermal barrier coatings
+          - Created multiphase CFD models to simulate molten droplet infiltration in porous media
+          - Formulated analytical 'feathery pipe network' model to predict infiltration depth based on coating properties
+          - Validated models against experimental data, achieving less than 10% error in infiltration depth
+          - Published findings in high-impact journal (Physics Of Fluids, IF 4.3) and presented at international conferences
+        project: Lunar regolith impacting lunar structures
+          - Developed CFD models to simulate high-velocity lunar regolith particles impacting lunar structures
+          - Implemented "Source Flow" technique to analytically solve for the non-continuum portion of the flowfield
+          - Presented findings at 73rd International Astronautical Congress in Paris, France. Receiving 3AF Edmund Brun Silver Medal Award in Student Paper competition.
+      - company: Lawrence Livermore National Laboratory
+        position: Defense Science and Technology Intern
+        date:
+        start_date: 2023-06
+        end_date: 2023-09
+        location: Livermore, CA
+        summary:
+        highlights:
+          - Used a 4th-order reconstructed discontinuous Galerkin solver in ALE3D to simulate 'pseudo-boiling' of supercritical water to further understand supercritical fluid physics
+          - Published findings in high-impact journal (Physics Of Fluids, IF 4.3)
+      - company: German Aerospace Center (DLR)
+        position: Visiting Scientist
+        date:
+        start_date: 2022-06
+        end_date: 2022-08
+        location: Cologne, Germany
+        summary:
+        highlights:
+          - Developed multiphase CFD model to understand CMAS infiltration in TBC
+          - Created pre-processing workflow to generate computational meshes from nano-CT scans of TBC microstructures
+      - company: Battelle
+        position: Advanced Mission Solutions Mechanical Engineering Intern
+        date:
+        start_date: 2021-05
+        end_date: 2022-02
+        location: Columbus, OH
+        summary:
+        highlights:
+          - Developed wing-icing CFD modeling workflow to automate 1000+ simulations for design optimization studies
+          - Created Matlab-based GUI to predict roll-moment stability on planes with partially/fully iced wings
+          - Used complex chemistry models in CFD simulations to understand requirements for fire-resistant floor designs
+          - Performed literature review and feasibility study for fluid-structure interaction model of a red blood cells
+      - company: University of Central Florida
+        position: Undergraduate Teaching Assistant
+        date:
+        start_date: 2021-01
+        end_date: 2021-05
+        location: Orlando, FL
+        summary:
+        highlights:
+          - Worked with students in Fundamentals of Aerodynamics for homework help, quiz corrections, and project tutorials
+          - Graded papers, quizzes, projects, and exams for over one-hundred students
+      - company: University of Central Florida
+        position: Undergraduate Learning Assistant
+        date:
+        start_date: 2018-01
+        end_date: 2018-05
+        location: Orlando, FL
+        summary:
+        highlights:
+          - Participate in Calculus I course design for an experimental active-learning-based course
+          - Tutored students in Calculus I during weekly office hours
+    projects:
+      - name: '[WindSDK](https://github.com/)'
+        date:
+        start_date: 2025-09
+        end_date: present
+        location:
+        summary: Open-source toolkit to arbitrarily query any weather data source
+        highlights:
+          - Arbitrarily query weather data from forecasts such as HRRR, or from high-fidelity CFD models
+          - Used in conjunction with CFD solvers and panel methods in a DARPA Albatross team
+
+    publications:
+      - title: 'Insight into pseudo-film-boiling in supercritical water under simplified interfacial conditions'
+        authors:
+          - '*Brendon Anthony Cavainolo*'
+          - Rebecca Barney
+          - Jean-Pierre Delplanque
+          - Robert Nourgaliev
+          - Patrick Greene
+          - Rose McCallen
+        summary:
+        doi: https://doi.org/10.1063/5.0280938
+        url: 
+        journal: Physics of Fluids v. 37 i. 9
+        date: 2023-07
+      - title: Evaluation of molten sand, dust, and ash infiltrating thermal barrier coatings: Numerical and analytical approaches
+        authors:
+          - '*Brendon Anthony Cavainolo*'
+          - Ravisankar Naraparaju
+          - Mohammaed-Rizviul Kabir
+          - Michael P. Kinzel
+        summary:
+        doi: https://doi.org/10.1063/5.0234882
+        url:
+        journal: Physics of Fluids v. 36 i. 11
+        date: 2022-12
+      - title: Numerical and Analytical Evaluations of Impact of Atmospheric Particles on Aircraft
+        authors:
+          - '*Brendon Anthony Cavainolo*'
+        summary:
+        doi: 
+        url: https://stars.library.ucf.edu/etd2024/15
+        journal: UCF Graduate Theses and Dissertations Post-2024
+        date: 2024-12
+      - title: Direct Simulation of CMAS Infiltrating TBC Microstructure
+        authors:
+          - '*Brendon Anthony Cavainolo*'
+          - Michael Kinzel
+        summary:
+        doi: https://doi.org/10.2514/6.2024-3618
+        url:
+        journal: AIAA Aviation Forum 2024
+        date: 2024-07
+      - title: Simulating CMAS infiltration of an EB-PVD thermal barrier coating using the volume-of-fluid method
+        authors:
+          - '*Brendon Anthony Cavainolo*'
+          - Ravisankar Naraparaju
+          - Mohammaed-Rizviul Kabir
+          - Michael P. Kinzel
+        summary:
+        doi: https://doi.org/10.2514/6.2023-4427
+        url:
+        journal: AIAA Aviation Forum 2023
+        date: 2023-07
+      - title: The Development of Computational Models for Melting-Solidification Applications Using the Volume-Of-Fluid Method
+        authors:
+          - '*Brendon Anthony Cavainolo*'
+        summary:
+        doi: 
+        url: https://purls.library.ucf.edu/go/DP0027499
+        journal: UCF Graduate Theses and Dissertations 2020-2023
+        date: 2023-05 
+      - title: CMAS Infiltration and Mitigation Strategies for Minimizing Premature Degradation Failure of High Temperature Ceramic Coatings in Turbine Engines
+        authors:
+          - Zachary Stein
+          - '*Brendon Anthony Cavainolo*'
+          - Laurine Tetard
+          - Michael Kinzel
+          - Ravisankar Naraparaju
+          - Uwe Schulz
+          - Seetha Raghavan
+        summary:
+        doi: https://doi.org/10.2514/6.2023-0179
+        url:
+        journal: AIAA SciTech 2023
+        date: 2023-01
+      - title: Investigation of volume-of-fluid method to simulate melting-solidification of CMAS particles
+        authors:
+          - '*Brendon Anthony Cavainolo*'
+          - Michael Kinzel
+        summary:
+        doi: https://doi.org/10.1115/FEDSM2022-85863
+        url: 
+        journal: ASME 2022 Fluids Engineering Division Summer Meeting
+        date: 2022-09
+      - title: Simulation and Validation of In-air Breakup of Supercooled Large Droplets Using a Volume-of-Fluid Method
+        authors:
+          - '*Brendon Anthony Cavainolo*'
+          - Michael P. Kinzel
+        summary:
+        doi: https://doi.org/10.2514/6.2022-3840
+        url:
+        journal: AIAA Aviation Forum 2022
+        date: 2022-06
+      - title: A Multistage Approach To Computational Modeling of Large Droplet Breakup
+        authors: 
+          - Jason Turner
+          - '*Brendon Anthony Cavainolo*'
+          - Michael P. Kinzel
+        summary:
+        doi: https://doi.org/10.2514/6.2020-1575
+        url:
+        journal: AIAA SciTech 2020
+        date: 2020-01
+    conferences:
+      - title: Physics-Informed Neural Networks for Predicting Steady Incompressible Flow Around Obstacles in Urban and Aerodynamic Settings
+        authors: 
+          - Sweety Sarker
+          - '*Brendon Cavainolo*'
+          - Michael Kinzel
+        summary:
+        doi: 
+        url: https://archive.aps.org/dfd/2025/k11/11/
+        conference: APS DFD 2025
+        date: 2025-11
+      - title: Drop levitation in a turbulent, coaxial sheath flow
+        authors:
+          - Sagar Gharti
+          - '*Brendon Anthony Cavainolo*'
+          - Michael Kinzel
+          - Andrew Dickerson
+        summary:
+        doi: 
+        url: https://archive.aps.org/dfd/2025/t08/3/
+        conference: APS DFD 2025
+        date: 2025-11
+      - title: Levitational Dynamics of a Droplet in a Vertical Wind Tunnel
+        authors: 
+          - Sagar Gharti
+          - Jacob Douglas Dockery
+          - '*Brendon Anthony Cavainolo*'
+          - Andrew Dickerson
+          - Michael Kinzel
+        summary:
+        doi:
+        url: https://archive.aps.org/dfd/2025/s00/86/
+        conference: APS DFD 2025
+        date: 2025-11
+      - title: Quantifying Air Layer Dynamics During Water Entry Using Computational Fluid Dynamics
+        authors: 
+          - Matthew Lauriston
+          - George Loubimov
+          - Jesse L. Belden
+          - '*Brendon Anthony Cavainolo*'
+          - Michael Kinzel
+        summary:
+        doi: 
+        url: https://archive.aps.org/dfd/2025/k11/11/
+        conference: APS DFD 2025
+        date: 2025-11
+      - title: Simulating Melting-solidification of Lunar Regolith Particles Using Coupled CFD Methods
+        authors: 
+          - '*Brendon Anthony Cavainolo*'
+          - Michael Kinzel
+        summary:
+        doi: 
+        url: https://iafastro.directory/iac/archive/browse/IAC-22/E2/1/69332/
+        conference: 73rd International Astronautical Congress
+        date: 2022-09
+    selected_honors:
+      - bullet: UCF Order of Pegasus (2023)
+      - bullet: 3AF Edmund Brun Silver Medal Award for Student Paper Competition at 73rd International Astronautical Congress (2022)
+      - bullet: National Science Foundation Graduate Research Fellowship (2021)
+    skills:
+      - label: Languages
+        details: Python, C, C++, Java, CUDA, Julia, Matlab, Bash
+      - label: ML Frameworks
+        details: PyTorch, TensorFlow
+      - label: Research Areas
+        details: Computational Fluid Dynamics, Multiphase Flows, Hypersonics, High-Performance Computing, Logistics Modeling, Atmospheric Modeling, Machine Learning for Physical Systems
+    # any_section_title:
+    #   - You can use any section title you want.
+    #   - 'You can choose any entry type for the section: `TextEntry`, `ExperienceEntry`, `EducationEntry`, `PublicationEntry`, `BulletEntry`, `NumberedEntry`, or `ReversedNumberedEntry`.'
+    #   - Markdown syntax is supported everywhere.
+    #   - The `design` field in YAML gives you control over almost any aspect of your CV design.
+    #   - See the [documentation](https://docs.rendercv.com) for more details.
+design:
+  theme: engineeringclassic
+  # page:
+  #   size: us-letter
+  #   top_margin: 0.7in
+  #   bottom_margin: 0.7in
+  #   left_margin: 0.7in
+  #   right_margin: 0.7in
+  #   show_footer: true
+  #   show_top_note: true
+  # colors:
+  #   body: rgb(0, 0, 0)
+  #   name: rgb(0, 79, 144)
+  #   headline: rgb(0, 79, 144)
+  #   connections: rgb(0, 79, 144)
+  #   section_titles: rgb(0, 79, 144)
+  #   links: rgb(0, 79, 144)
+  #   footer: rgb(128, 128, 128)
+  #   top_note: rgb(128, 128, 128)
+  # typography:
+  #   line_spacing: 0.6em
+  #   alignment: justified
+  #   date_and_location_column_alignment: right
+  #   font_family:
+  #     body: Raleway
+  #     name: Raleway
+  #     headline: Raleway
+  #     connections: Raleway
+  #     section_titles: Raleway
+  #   font_size:
+  #     body: 10pt
+  #     name: 30pt
+  #     headline: 10pt
+  #     connections: 10pt
+  #     section_titles: 1.4em
+  #   small_caps:
+  #     name: false
+  #     headline: false
+  #     connections: false
+  #     section_titles: false
+  #   bold:
+  #     name: false
+  #     headline: false
+  #     connections: false
+  #     section_titles: false
+  # links:
+  #   underline: false
+  #   show_external_link_icon: false
+  # header:
+  #   alignment: left
+  #   photo_width: 3.5cm
+  #   photo_position: left
+  #   photo_space_left: 0.4cm
+  #   photo_space_right: 0.4cm
+  #   space_below_name: 0.7cm
+  #   space_below_headline: 0.7cm
+  #   space_below_connections: 0.7cm
+  #   connections:
+  #     phone_number_format: national
+  #     hyperlink: true
+  #     show_icons: true
+  #     display_urls_instead_of_usernames: false
+  #     separator: ''
+  #     space_between_connections: 0.5cm
+  # section_titles:
+  #   type: with_full_line
+  #   line_thickness: 0.5pt
+  #   space_above: 0.5cm
+  #   space_below: 0.3cm
+  # sections:
+  #   allow_page_break: true
+  #   space_between_regular_entries: 1.2em
+  #   space_between_text_based_entries: 0.3em
+  #   show_time_spans_in: []
+  # entries:
+  #   date_and_location_width: 4.15cm
+  #   side_space: 0.2cm
+  #   space_between_columns: 0.1cm
+  #   allow_page_break: false
+  #   short_second_row: false
+  #   summary:
+  #     space_above: 0.12cm
+  #     space_left: 0cm
+  #   highlights:
+  #     bullet: •
+  #     nested_bullet: •
+  #     space_left: 0cm
+  #     space_above: 0.12cm
+  #     space_between_items: 0.12cm
+  #     space_between_bullet_and_text: 0.5em
+  # templates:
+  #   footer: '*NAME -- PAGE_NUMBER/TOTAL_PAGES*'
+  #   top_note: '*LAST_UPDATED CURRENT_DATE*'
+  #   single_date: MONTH_ABBREVIATION YEAR
+  #   date_range: START_DATE – END_DATE
+  #   time_span: HOW_MANY_YEARS YEARS HOW_MANY_MONTHS MONTHS
+  #   one_line_entry:
+  #     main_column: '**LABEL:** DETAILS'
+  #   education_entry:
+  #     main_column: |-
+  #       **INSTITUTION**, DEGREE in AREA -- LOCATION
+  #       SUMMARY
+  #       HIGHLIGHTS
+  #     degree_column:
+  #     date_and_location_column: DATE
+  #   normal_entry:
+  #     main_column: |-
+  #       **NAME** -- **LOCATION**
+  #       SUMMARY
+  #       HIGHLIGHTS
+  #     date_and_location_column: DATE
+  #   experience_entry:
+  #     main_column: |-
+  #       **POSITION**, COMPANY -- LOCATION
+  #       SUMMARY
+  #       HIGHLIGHTS
+  #     date_and_location_column: DATE
+  #   publication_entry:
+  #     main_column: |-
+  #       **TITLE**
+  #       SUMMARY
+  #       AUTHORS
+  #       URL (JOURNAL)
+  #     date_and_location_column: DATE
+locale:
+  language: english
+  # last_updated: Last updated in
+  # month: month
+  # months: months
+  # year: year
+  # years: years
+  # present: present
+  # month_abbreviations:
+  #   - Jan
+  #   - Feb
+  #   - Mar
+  #   - Apr
+  #   - May
+  #   - June
+  #   - July
+  #   - Aug
+  #   - Sept
+  #   - Oct
+  #   - Nov
+  #   - Dec
+  # month_names:
+  #   - January
+  #   - February
+  #   - March
+  #   - April
+  #   - May
+  #   - June
+  #   - July
+  #   - August
+  #   - September
+  #   - October
+  #   - November
+  #   - December
+settings:
+  current_date: '2025-12-22'
+  render_command:
+    design:
+    locale:
+    typst_path: rendercv_output/NAME_IN_SNAKE_CASE_CV.typ
+    pdf_path: rendercv_output/NAME_IN_SNAKE_CASE_CV.pdf
+    markdown_path: rendercv_output/NAME_IN_SNAKE_CASE_CV.md
+    html_path: rendercv_output/NAME_IN_SNAKE_CASE_CV.html
+    png_path: rendercv_output/NAME_IN_SNAKE_CASE_CV.png
+    dont_generate_markdown: false
+    dont_generate_html: false
+    dont_generate_typst: false
+    dont_generate_pdf: false
+    dont_generate_png: false
+  bold_keywords: []
