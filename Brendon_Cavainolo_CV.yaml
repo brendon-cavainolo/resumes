@@ -14,9 +14,6 @@ cv:
       username: brendon-cavainolo
   custom_connections:
   sections:
-    Welcome to RenderCV:
-      - RenderCV reads a CV written in a YAML file, and generates a PDF with professional typography.
-      - See the [documentation](https://docs.rendercv.com) for more details.
     education:
       - institution: University of Central Florida
         area: Aerospace Engineering
