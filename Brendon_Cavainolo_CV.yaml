@@ -262,22 +262,22 @@ cv:
         journal: AIAA SciTech 2020
         date: 2020-01
     Grants_and_Contracts:
-      - title: Integration of TEUs as Payloads for Rocket Missions
-        company: Luminaflows (Advanced CFD Solutions, LLC.)
-        role: Principal Investigator
-        sponsor: Air Force Research Laboratory
-        amount: $200,000
-        date:
+      - name: Integration of TEUs as Payloads for Rocket Missions
+        location: Luminaflows (Advanced CFD Solutions, LLC.)
         start_date: 2025-07
         end_date: 2026-01
-      - title: Real-time Lattice Boltzmann CFD for Helicopter Training Simulators
-        company: Luminaflows (Advanced CFD Solutions, LLC.)
-        role: Key Personnel
-        sponsor: Naval Air Warfare Center
-        amount: $140,000
-        date:
+        highlights:
+          - 'Role: Principal Investigator'
+          - 'Sponsor: Air Force Research Laboratory'
+          - 'Amount: $200,000'
+      - name: Real-time Lattice Boltzmann CFD for Helicopter Training Simulators
+        location: Luminaflows (Advanced CFD Solutions, LLC.)
         start_date: 2025-07
         end_date: 2026-01
+        highlights:
+          - 'Role: Key Personnel'
+          - 'Sponsor: Naval Air Warfare Center'
+          - 'Amount: $140,000'
     conferences:
       - title: Physics-Informed Neural Networks for Predicting Steady Incompressible Flow Around Obstacles in Urban and Aerodynamic Settings
         authors: 
