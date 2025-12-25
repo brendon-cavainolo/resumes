@@ -32,7 +32,7 @@ cv:
           - NSF Graduate Research Fellowship (2021)
       - institution: University of Central Florida
         area: Aerospace Engineering
-        degree: BS
+        degree: MS
         date:
         start_date: 2017-08
         end_date: 2021-05
@@ -68,8 +68,8 @@ cv:
         end_date: present
         location: Daytona Beach, FL (remote)
         summary:
-        project: DARPA Albatross
         highlights:
+          - '*DARPA Albatross*'
           - Provided computational modeling support for full vehicle development cycle.
           - Created a tool to downsample weather forecasts to use as boundary conditions for mesoscale CFD models.
           - Automated weather-to-CFD pipeline with GPU-based HPC, achieving real-time results
@@ -81,17 +81,17 @@ cv:
         location: Orlando, FL
         summary:
         highlights:
-        project: Hypersonic Shock-droplet Interactions (AFOSR)
+          - '*Hypersonic Shock-droplet Interactions (AFOSR)*'
           - Developed computational models to understand the physics of high-speed shocks interacting with droplets
           - Created in-solver algorithms to understand relative contributions of different forces on droplets
           - Used image-processing techniques to extract droplet shape data to compare to experiments
           - Employed signal processing algorithms to analyze droplet instabilities
-        project: Molten droplet infiltration in thermal barrier coatings
+          - '*Molten droplet infiltration in thermal barrier coatings*'
           - Created multiphase CFD models to simulate molten droplet infiltration in porous media
           - Formulated analytical 'feathery pipe network' model to predict infiltration depth based on coating properties
           - Validated models against experimental data, achieving less than 10% error in infiltration depth
           - Published findings in high-impact journal (Physics Of Fluids, IF 4.3) and presented at international conferences
-        project: Lunar regolith impacting lunar structures
+          - '*Lunar regolith impacting lunar structures*'
           - Developed CFD models to simulate high-velocity lunar regolith particles impacting lunar structures
           - Implemented "Source Flow" technique to analytically solve for the non-continuum portion of the flowfield
           - Presented findings at 73rd International Astronautical Congress in Paris, France. Receiving 3AF Edmund Brun Silver Medal Award in Student Paper competition.
@@ -172,7 +172,7 @@ cv:
         url: 
         journal: Physics of Fluids v. 37 i. 9
         date: 2023-07
-      - title: Evaluation of molten sand, dust, and ash infiltrating thermal barrier coatings: Numerical and analytical approaches
+      - title: Evaluation of molten sand, dust, and ash infiltrating thermal barrier coatings Numerical and analytical approaches
         authors:
           - '*Brendon Anthony Cavainolo*'
           - Ravisankar Naraparaju
